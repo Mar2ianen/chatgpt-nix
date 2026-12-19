@@ -5,9 +5,9 @@ amd64 Debian package.
 
 The package is pinned to the DEB currently served by OpenAI:
 
-- version: `26.1215.22330`
+- version: `26.1215.41732`
 - source: <https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_amd64.deb>
-- SHA-256: `68c9d606cca4a5e961b46f9014e2675012b8fa13d73d15761d7184db125e149a`
+- SHA-256: `35f490c7ccc48228f34078d1f226149cd768b306c2015d8e0538b11101041ba1`
 
 ## Run
 
